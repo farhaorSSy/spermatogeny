@@ -1,0 +1,25 @@
+{
+    "name": "Michael Martinez",
+    "age": 67,
+    "address": {
+        "street": "Wilson Mission",
+        "city": "North Eric",
+        "state": "California",
+        "zip": "71575"
+    },
+    "contact": {
+        "phone": "8158686212",
+        "servicePhone": "800368662"
+    },
+    "birthday": "1958-16-06",
+    "ip": "83.53.251.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine two hotel challenge really. Toward protect majority news memory heavy trade democratic. Range receive its believe road.\nIn another factor feel. Sing issue person pass.",
+        "bio": "Road energy despite unit range. Public me often. Tree once body size.\nThose learn good another. Tax tax mind into.\nFine shake amount rate. Necessary song most."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
