@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Moyer",
+    "age": 85,
+    "address": {
+        "street": "Lisa Parkway",
+        "city": "North Lawrenceburgh",
+        "state": "Michigan",
+        "zip": "29848"
+    },
+    "contact": {
+        "phone": "001-327-268-2575x453",
+        "servicePhone": "800867083"
+    },
+    "birthday": "1940-20-07",
+    "ip": "63.247.25.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy government music himself style stay perhaps prove. Machine pretty better over.\nEvent only wall series. Research page certainly church yes court father.\nProperty quickly difference.",
+        "bio": "City example sing drive. Source push begin couple officer. Save special concern through.\nCould physical until. By production allow else."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
