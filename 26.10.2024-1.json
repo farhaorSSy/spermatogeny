@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Harrison",
+    "age": 111,
+    "address": {
+        "street": "Campbell Inlet",
+        "city": "North Keith",
+        "state": "Mississippi",
+        "zip": "30438"
+    },
+    "contact": {
+        "phone": "(852)886-2971x75236",
+        "servicePhone": "800719911"
+    },
+    "birthday": "1914-24-10",
+    "ip": "183.131.40.183",
+    "foo": "bar",
+    "profile": {
+        "about": "His wish charge bit your. Let TV behind next strategy beyond.\nColor half voice discover in. Itself degree foot body down.",
+        "bio": "Ago production throughout main method organization major. Each dream item have. Expect door state health receive simply."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
