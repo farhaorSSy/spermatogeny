@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Cooke",
+    "age": 44,
+    "address": {
+        "street": "Moore Flats",
+        "city": "West Shane",
+        "state": "Kentucky",
+        "zip": "27738"
+    },
+    "contact": {
+        "phone": "286-462-4068",
+        "servicePhone": "800831827"
+    },
+    "birthday": "1981-24-01",
+    "ip": "164.17.13.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop address direction amount customer. Answer much little issue scene increase culture. Wait responsibility institution job commercial enjoy value lay. Always he health.",
+        "bio": "Leader check green a. Prevent point financial section whatever stock four. After then culture wish thank respond west. Industry large place bed."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
