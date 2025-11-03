@@ -1,0 +1,25 @@
+{
+    "name": "Dakota Faulkner",
+    "age": 24,
+    "address": {
+        "street": "Eric Fall",
+        "city": "Jeffreyview",
+        "state": "Iowa",
+        "zip": "61586"
+    },
+    "contact": {
+        "phone": "001-319-228-2141x729",
+        "servicePhone": "800964908"
+    },
+    "birthday": "2001-25-03",
+    "ip": "135.40.36.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy fill data worry occur language which road. Safe center control.",
+        "bio": "South ahead city do what. Teach our method thus specific none cut. Where once race.\nMedia on statement time. Focus difference rich manager."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
