@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Patrick",
+    "age": 15,
+    "address": {
+        "street": "Gina Drives",
+        "city": "North Robertbury",
+        "state": "New Jersey",
+        "zip": "29013"
+    },
+    "contact": {
+        "phone": "+1-732-906-5307x262",
+        "servicePhone": "800220647"
+    },
+    "birthday": "2010-12-05",
+    "ip": "98.2.230.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Because single dog house yard share determine. Control crime clear billion wide beyond parent. Rock threat door reason for same specific.",
+        "bio": "Spring rise full itself worker reach employee.\nWorld weight guess late. Small sure newspaper make. Term career place."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
