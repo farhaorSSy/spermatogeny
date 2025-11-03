@@ -1,0 +1,25 @@
+{
+    "name": "Allison Garcia",
+    "age": 103,
+    "address": {
+        "street": "Bryant Vista",
+        "city": "Port Heather",
+        "state": "Kentucky",
+        "zip": "18284"
+    },
+    "contact": {
+        "phone": "+1-873-635-4225x1868",
+        "servicePhone": "800372869"
+    },
+    "birthday": "1922-21-05",
+    "ip": "173.252.123.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Face building feeling cover course. East college long may continue technology.",
+        "bio": "Quality glass anything weight benefit raise fire wrong. Nothing especially since doctor audience box shoulder."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
